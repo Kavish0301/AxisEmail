@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Axis Emails Tracker</title>
+  <link rel="stylesheet" href="axis.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>📧 Axis Emails Tracker</h1>
+    <div class="actions">
+      <input type="date">
+      <button>Export Report</button>
+    </div>
+  </header>
+
+  <!-- Summary Cards -->
+  <section class="cards">
+    <div class="card">
+      <h3>Emails Today</h3>
+      <p class="big">58</p>
+    </div>
+
+    <div class="card success">
+      <h3>Delivered</h3>
+      <p class="big">45</p>
+    </div>
+
+    <div class="card warning">
+      <h3>Delivered in 4 Hrs</h3>
+      <p class="big">38</p>
+    </div>
+
+    <div class="card danger">
+      <h3>Late Emails</h3>
+      <p class="big">7</p>
+    </div>
+  </section>
+
+  <!-- Charts (UI only placeholders) -->
+  <section class="charts">
+    <div class="chart-box">
+      <h3>Daily Emails Received</h3>
+      <div class="fake-chart">Bar Chart Area</div>
+    </div>
+
+    <div class="chart-box">
+      <h3>Delivery Status</h3>
+      <div class="fake-chart">Donut Chart Area</div>
+    </div>
+  </section>
+
+  <!-- Table -->
+  <section class="table-section">
+    <h3>Email Records</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Email ID</th>
+          <th>Subject</th>
+          <th>Received Time</th>
+          <th>Delivery Time</th>
+          <th>Status</th>
+          <th>Duration</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>AX-56734</td>
+          <td>Login Alert</td>
+          <td>10:30 AM</td>
+          <td>12:15 PM</td>
+          <td class="green">Delivered</td>
+          <td>1h 45m</td>
+        </tr>
+        <tr>
+          <td>AX-48219</td>
+          <td>Account Statement</td>
+          <td>02:15 PM</td>
+          <td>06:25 PM</td>
+          <td class="orange">Late</td>
+          <td>4h 10m</td>
+        </tr>
+        <tr>
+          <td>AX-38907</td>
+          <td>Failed Transaction</td>
+          <td>03:00 PM</td>
+          <td>--</td>
+          <td class="red">Failed</td>
+          <td>--</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</body>
+</html>
